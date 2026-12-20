@@ -1,5 +1,5 @@
 // Factory sound presets (each lists only what it changes from the engine defaults). Presets set the sound only:
-// the sequencer settings and the patterns stay as they are. License: MITNC-1.0.
+// the sequencer settings and the patterns stay as they are. License: MIT.
 // Engine defaults: saw, tuning 0, cutoff 30%, resonance 70%, env mod 55%, decay 45%, accent 60%, volume 70%.
 #pragma once
 #include "MalachiteEngine.hpp"

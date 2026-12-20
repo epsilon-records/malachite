@@ -1,5 +1,5 @@
 // Malachite — DPF plugin wrapper: parameters, programs, patterns (saved as state), host transport, MIDI notes and
-// MIDI Learn, and direct access for the UI (scope and sequencer position). License: MITNC-1.0.
+// MIDI Learn, and direct access for the UI (scope and sequencer position). License: MIT.
 #pragma once
 #include "DistrhoPlugin.hpp"
 #include "ParamDefs.hpp"
@@ -32,7 +32,7 @@ protected:
     }
     const char* getMaker() const override { return "Epsilon Audio"; }
     const char* getHomePage() const override { return "https://epsilonrecords.com"; }
-    const char* getLicense() const override { return "LicenseRef-MITNC-1.0"; }
+    const char* getLicense() const override { return "MIT"; }
     uint32_t getVersion() const override { return d_version(1, 2, 0); }
 
     void initAudioPort(bool input, uint32_t index, AudioPort& port) override {

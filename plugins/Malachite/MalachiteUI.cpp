@@ -1,4 +1,4 @@
-// Malachite — custom vector UI (DPF/NanoVG). Original design. License: MITNC-1.0.
+// Malachite — custom vector UI (DPF/NanoVG). Original design. License: MIT.
 #include "DistrhoUI.hpp"
 #include "MalachitePlugin.hpp"
 #include "UserPresets.hpp"
