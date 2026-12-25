@@ -1,4 +1,4 @@
-// Malachite — plugin entry point. License: MIT.
+// Malachite — plugin entry point. License: MITNC-1.0.
 #include "MalachitePlugin.hpp"
 
 START_NAMESPACE_DISTRHO

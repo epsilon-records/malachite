@@ -7,7 +7,7 @@
 // anti-aliasing (ADAA), which keeps the saturation's harmonics from folding back into the audible range.
 // Clean-room implementation from public, generic techniques (polyBLEP oscillators, Zavalishin TPT ladder,
 // halfband oversampling, ADAA after Parker, Zavalishin and Le Bivic, DAFx 2016). No
-// third-party product code, assets, firmware or disassembly were used. License: MIT (see LICENSE).
+// third-party product code, assets, firmware or disassembly were used. License: MITNC-1.0 (see LICENSE).
 #pragma once
 #include "common/Halfband.hpp"
 #include <algorithm>
